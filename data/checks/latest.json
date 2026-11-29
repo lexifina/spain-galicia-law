@@ -1,12 +1,14 @@
 {
- "generated": "2026-11-28T08:11:50Z",
+ "generated": "2026-11-29T06:29:27Z",
  "latest": {
   "boe-autonomico|spain/galicia/acts": {
    "attempt": 1,
    "audit": {
-    "examples": [],
-    "match_neither": 0,
-    "match_new": 7,
+    "examples": [
+     "BOE-A-2001-19609: 2 of 60 blocks of the page not found here; 434 of 39612 letters here not on the page as such"
+    ],
+    "match_neither": 1,
+    "match_new": 6,
     "match_old": 0,
     "method": "the BOE's consolidated-text page (www.boe.es/buscar/act.php?id=<id>, HTML, the text as the BOE publishes it for readers) read for norms published or read this check, and compared with the files at the tip, letters and digits: every block of the page found in the files, and at most 3% of the files' letters not on the page as such (heading blocks the XML keeps and the page no longer shows)",
     "sampled": 7,
@@ -26,14 +28,19 @@
     "repo": 217,
     "source_in_scope": 217
    },
-   "check_id": "es-boe-autonomico-20261128T063139Z",
+   "check_id": "es-boe-autonomico-20261129T062453Z",
    "commits": null,
    "corpus": "spain/galicia/acts",
    "error": null,
-   "finished": "2026-11-28T06:32:15Z",
-   "flags": [],
+   "finished": "2026-11-29T06:25:33Z",
+   "flags": [
+    {
+     "detail": "1 of 7 read again by a second route disagree",
+     "flag": "audit-disagrees"
+    }
+   ],
    "gap": 0,
-   "note": "the BOE's list of 12498 consolidated norms (8873 Estatal, 3625 Autonómico) was read once at 05:28 UTC for the 20 Spanish corpora (check es-boe-estatal-20261128T052859Z); this repository's data run to 2026-10-30",
+   "note": "the BOE's list of 12498 consolidated norms (8873 Estatal, 3625 Autonómico) was read once at 05:24 UTC for the 20 Spanish corpora (check es-boe-estatal-20261129T052417Z); this repository's data run to 2026-10-30",
    "outcome": "no-change",
    "published": {
     "added": [],
@@ -48,9 +55,9 @@
     "changed": [],
     "removed": []
    },
-   "snapshot": "2026-11-27T23:10:03Z",
+   "snapshot": "2026-11-28T06:15:37Z",
    "source": "boe-autonomico",
-   "started": "2026-11-28T06:31:39Z",
+   "started": "2026-11-29T06:24:53Z",
    "unexplained": 0,
    "verify": {
     "cycle_days": 30,
