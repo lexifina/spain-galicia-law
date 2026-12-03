@@ -1,20 +1,23 @@
 {
- "generated": "2026-12-02T06:32:46Z",
+ "generated": "2026-12-03T06:33:45Z",
  "latest": {
   "boe-autonomico|spain/galicia/acts": {
    "attempt": 1,
    "audit": {
-    "examples": [],
-    "match_neither": 0,
-    "match_new": 8,
+    "examples": [
+     "BOE-A-2007-494: 1 of 10 blocks of the page not found here; 293 of 7559 letters here not on the page as such",
+     "BOE-A-2007-885: 0 of 78 blocks of the page not found here; 4579 of 70634 letters here not on the page as such"
+    ],
+    "match_neither": 2,
+    "match_new": 5,
     "match_old": 0,
     "method": "the BOE's consolidated-text page (www.boe.es/buscar/act.php?id=<id>, HTML, the text as the BOE publishes it for readers) read for norms published or read this check, and compared with the files at the tip, letters and digits: every block of the page found in the files, and at most 3% of the files' letters not on the page as such (heading blocks the XML keeps and the page no longer shows)",
-    "sampled": 8,
+    "sampled": 7,
     "unread": 0
    },
    "census": {
     "awaiting_text": 0,
-    "checked": 8,
+    "checked": 7,
     "current": 217,
     "gone": 0,
     "held": 217,
@@ -26,43 +29,46 @@
     "repo": 217,
     "source_in_scope": 217
    },
-   "check_id": "es-boe-autonomico-20261202T062803Z",
+   "check_id": "es-boe-autonomico-20261203T062858Z",
    "commits": null,
    "corpus": "spain/galicia/acts",
    "error": null,
-   "finished": "2026-12-02T06:28:45Z",
-   "flags": [],
+   "finished": "2026-12-03T06:29:34Z",
+   "flags": [
+    {
+     "detail": "2 of 7 read again by a second route disagree",
+     "flag": "audit-disagrees"
+    }
+   ],
    "gap": 0,
-   "note": "the BOE's list of 12504 consolidated norms (8877 Estatal, 3627 Autonómico) was read once at 05:26 UTC for the 20 Spanish corpora (check es-boe-estatal-20261202T052654Z); this repository's data run to 2026-10-30",
-   "outcome": "changed",
+   "note": "the BOE's list of 12504 consolidated norms (8877 Estatal, 3627 Autonómico) was read once at 05:28 UTC for the 20 Spanish corpora (check es-boe-estatal-20261203T052858Z); this repository's data run to 2026-10-30",
+   "outcome": "no-change",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 27,
+   "requests": 25,
    "runner": "lawwatch spain (e9c9e7e229)",
    "schema": "lexifina-check/1",
    "seen": {
     "added": [],
-    "changed": [
-     "BOE-A-1981-9564"
-    ],
+    "changed": [],
     "removed": []
    },
-   "snapshot": "2026-12-01T12:45:26Z",
+   "snapshot": "2026-12-02T11:34:27Z",
    "source": "boe-autonomico",
-   "started": "2026-12-02T06:28:03Z",
+   "started": "2026-12-03T06:28:58Z",
    "unexplained": 0,
    "verify": {
     "cycle_days": 30,
     "examples": [],
     "held": 192,
-    "method": "each norm's consolidated XML read again from the BOE (api/legislacion-consolidada/id/<id>, 8 reads, 2.5 s apart), rendered by the repository's own builder (es_ccaa.py and gitlaw_common), and the text in force today compared with the files at the tip of main, git blob by git blob (byte for byte); a rotating sweep reads every held norm within 30 days (7 of 192 swept this check)",
+    "method": "each norm's consolidated XML read again from the BOE (api/legislacion-consolidada/id/<id>, 7 reads, 2.5 s apart), rendered by the repository's own builder (es_ccaa.py and gitlaw_common), and the text in force today compared with the files at the tip of main, git blob by git blob (byte for byte); a rotating sweep reads every held norm within 30 days (7 of 192 swept this check)",
     "ok": true,
     "swept": 7,
     "unread": 0,
-    "versions_checked": 8,
+    "versions_checked": 7,
     "versions_differ": 0
    }
   }
