@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-05T06:34:05Z",
+ "generated": "2026-12-06T06:47:10Z",
  "latest": {
   "boe-autonomico|spain/galicia/acts": {
    "attempt": 1,
    "audit": {
     "examples": [
-     "BOE-A-2009-805: 62 of 228 blocks of the page not found here; 33412 of 190796 letters here not on the page as such"
+     "BOE-A-2011-13120: 1 of 183 blocks of the page not found here; 409 of 113983 letters here not on the page as such"
     ],
     "match_neither": 1,
-    "match_new": 6,
+    "match_new": 5,
     "match_old": 0,
     "method": "the BOE's consolidated-text page (www.boe.es/buscar/act.php?id=<id>, HTML, the text as the BOE publishes it for readers) read for norms published or read this check, and compared with the files at the tip, letters and digits: every block of the page found in the files, and at most 3% of the files' letters not on the page as such (heading blocks the XML keeps and the page no longer shows)",
-    "sampled": 7,
+    "sampled": 6,
     "unread": 0
    },
    "census": {
@@ -28,38 +28,36 @@
     "repo": 217,
     "source_in_scope": 217
    },
-   "check_id": "es-boe-autonomico-20261205T062925Z",
+   "check_id": "es-boe-autonomico-20261206T064304Z",
    "commits": null,
    "corpus": "spain/galicia/acts",
    "error": null,
-   "finished": "2026-12-05T06:30:02Z",
+   "finished": "2026-12-06T06:43:38Z",
    "flags": [
     {
-     "detail": "1 of 7 read again by a second route disagree",
+     "detail": "1 of 6 read again by a second route disagree",
      "flag": "audit-disagrees"
     }
    ],
    "gap": 1,
-   "note": "the BOE's list of 12506 consolidated norms (8878 Estatal, 3628 Autonómico) was read once at 05:28 UTC for the 20 Spanish corpora (check es-boe-estatal-20261205T052759Z); this repository's data run to 2026-10-30",
-   "outcome": "changed",
+   "note": "the BOE's list of 12506 consolidated norms (8878 Estatal, 3628 Autonómico) was read once at 05:42 UTC for the 20 Spanish corpora (check es-boe-estatal-20261206T054221Z); this repository's data run to 2026-10-30",
+   "outcome": "no-change",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 25,
+   "requests": 24,
    "runner": "lawwatch spain (e9c9e7e229)",
    "schema": "lexifina-check/1",
    "seen": {
     "added": [],
-    "changed": [
-     "BOE-A-2011-1647"
-    ],
+    "changed": [],
     "removed": []
    },
-   "snapshot": "2026-12-04T23:10:02Z",
+   "snapshot": "2026-12-05T06:15:30Z",
    "source": "boe-autonomico",
-   "started": "2026-12-05T06:29:25Z",
+   "started": "2026-12-06T06:43:04Z",
    "unexplained": 0,
    "verify": {
     "cycle_days": 30,
