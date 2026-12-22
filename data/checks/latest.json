@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T15:19:21Z",
+ "generated": "2026-12-22T15:19:54Z",
  "latest": {
   "boe-autonomico|spain/galicia/acts": {
    "attempt": 9,
@@ -17,11 +17,11 @@
     "repo": 217,
     "source_in_scope": 217
    },
-   "check_id": "es-boe-autonomico-20261221T151626Z",
+   "check_id": "es-boe-autonomico-20261222T151701Z",
    "commits": null,
    "corpus": "spain/galicia/acts",
    "error": "KeyError: 'backfill'",
-   "finished": "2026-12-21T15:16:58Z",
+   "finished": "2026-12-22T15:17:33Z",
    "flags": [
     {
      "detail": "2 norms new or updated at the BOE over 7 days ago are not here in that form",
@@ -29,14 +29,14 @@
     }
    ],
    "gap": 6,
-   "note": "the BOE's list of 12515 consolidated norms (8885 Estatal, 3630 Autonómico) was read once at 15:05 UTC for the 20 Spanish corpora (check es-boe-autonomico-20261221T150534Z); this repository's data run to 2026-10-30",
+   "note": "the BOE's list of 12516 consolidated norms (8886 Estatal, 3630 Autonómico) was read once at 15:06 UTC for the 20 Spanish corpora (check es-boe-autonomico-20261222T150606Z); this repository's data run to 2026-10-30",
    "outcome": "failed",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 22,
+   "requests": 23,
    "runner": "lawwatch spain (e9c9e7e229)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -44,9 +44,9 @@
     "changed": [],
     "removed": []
    },
-   "snapshot": "2026-12-21T13:28:05Z",
+   "snapshot": "2026-12-22T12:47:42Z",
    "source": "boe-autonomico",
-   "started": "2026-12-21T15:16:26Z",
+   "started": "2026-12-22T15:17:01Z",
    "unexplained": 0,
    "verify": null
   }
