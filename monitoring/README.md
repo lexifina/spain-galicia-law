@@ -6,18 +6,22 @@
 
 Cómo supervisa global-law todos los países: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Esta página hace lo mismo solo para Galicia: cada vez que se lee una fuente oficial, cuándo y qué resultó (normas añadidas, modificadas y retiradas). La forma legible por máquina está en [data/checks/](../data/checks/) (JSON Lines, esquema `lexifina-check/1`), en `git log` como commits `Kind: check`, y mes a mes en [checks/](checks/).
 
-**Última comprobación:** 2026-12-22 15:17 UTC, Legislación consolidada del BOE, comunidades autónomas (datos abiertos): 23 direcciones leídas; 0 añadidas, 0 modificadas, 0 retiradas; la comprobación falló; 6 sin publicar, 0 de ellas sin motivo. Avisos: `publish-lag`.
+**Última comprobación:** 2026-12-29 06:12 UTC, Legislación consolidada del BOE, comunidades autónomas (datos abiertos): 15 direcciones leídas; 0 añadidas, 0 modificadas, 0 retiradas; sin cambios; 5 sin publicar, 0 de ellas sin motivo. Avisos: `publish-lag`.
 
 ## Fuentes
 
 | Fuente | Carpetas | Frecuencia | Última comprobación correcta | Último resultado | Estado |
 | --- | --- | --- | --- | --- | --- |
-| [Legislación consolidada del BOE, comunidades autónomas (datos abiertos)](https://www.boe.es/datosabiertos/api/api.php) | `estatuto-de-autonomia/`, `ley-*/`, `decreto-ley-*/`, `decreto-legislativo-*/`, `…` | diaria | 2026-12-10 01:02 UTC | la comprobación falló | vigilada |
+| [Legislación consolidada del BOE, comunidades autónomas (datos abiertos)](https://www.boe.es/datosabiertos/api/api.php) | `estatuto-de-autonomia/`, `ley-*/`, `decreto-ley-*/`, `decreto-legislativo-*/`, `…` | diaria | 2026-12-29 06:12 UTC | sin cambios | vigilada |
 
 ## Los últimos 30 días
 
 | Inicio (UTC) | Fuente | Leídas | Añadidas | Modificadas | Retiradas | Sin publicar (sin motivo) | Resultado | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-29 06:12](checks/2026-12.md#es-boe-autonomico-20261229t061221z) | boe-autonomico | 15 | 0 | 0 | 0 | 5 (0) | sin cambios `publish-lag` | — |
+| [2026-12-28 22:54](checks/2026-12.md#es-boe-autonomico-20261228t225412z) | boe-autonomico | 0 | 0 | 0 | 0 | 0 (0) | la comprobación falló | — |
+| [2026-12-23 08:16](checks/2026-12.md#es-boe-autonomico-20261223t081647z) | boe-autonomico | 22 | 0 | 0 | 0 | 6 (0) | la comprobación falló `publish-lag` | — |
+| [2026-12-23 06:20](checks/2026-12.md#es-boe-autonomico-20261223t062045z) | boe-autonomico | 23 | 0 | 0 | 0 | 6 (0) | la comprobación falló `publish-lag` | — |
 | [2026-12-22 15:17](checks/2026-12.md#es-boe-autonomico-20261222t151701z) | boe-autonomico | 23 | 0 | 0 | 0 | 6 (0) | la comprobación falló `publish-lag` | — |
 | [2026-12-22 14:16](checks/2026-12.md#es-boe-autonomico-20261222t141640z) | boe-autonomico | 23 | 0 | 0 | 0 | 6 (0) | la comprobación falló `publish-lag` | — |
 | [2026-12-22 13:16](checks/2026-12.md#es-boe-autonomico-20261222t131634z) | boe-autonomico | 23 | 0 | 0 | 0 | 6 (0) | la comprobación falló `publish-lag` | — |
@@ -120,13 +124,6 @@ Cómo supervisa global-law todos los países: [global-law monitoring/](https://g
 | [2026-12-01 06:31](checks/2026-12.md#es-boe-autonomico-20261201t063156z) | boe-autonomico | 25 | 0 | 0 | 0 | 0 (0) | sin cambios `audit-disagrees` | — |
 | [2026-11-30 06:25](checks/2026-11.md#es-boe-autonomico-20261130t062508z) | boe-autonomico | 25 | 0 | 0 | 0 | 0 (0) | sin cambios `audit-disagrees` | — |
 | [2026-11-29 06:24](checks/2026-11.md#es-boe-autonomico-20261129t062453z) | boe-autonomico | 25 | 0 | 0 | 0 | 0 (0) | sin cambios `audit-disagrees` | — |
-| [2026-11-28 06:31](checks/2026-11.md#es-boe-autonomico-20261128t063139z) | boe-autonomico | 25 | 0 | 0 | 0 | 0 (0) | sin cambios | — |
-| [2026-11-27 06:29](checks/2026-11.md#es-boe-autonomico-20261127t062945z) | boe-autonomico | 25 | 0 | 0 | 0 | 0 (0) | sin cambios `audit-disagrees` | — |
-| [2026-11-26 06:29](checks/2026-11.md#es-boe-autonomico-20261126t062944z) | boe-autonomico | 25 | 0 | 0 | 0 | 0 (0) | sin cambios `audit-disagrees` | — |
-| [2026-11-25 06:25](checks/2026-11.md#es-boe-autonomico-20261125t062518z) | boe-autonomico | 25 | 0 | 0 | 0 | 0 (0) | sin cambios `audit-disagrees` | — |
-| [2026-11-24 07:25](checks/2026-11.md#es-boe-autonomico-20261124t072527z) | boe-autonomico | 25 | 0 | 0 | 0 | 0 (0) | sin cambios | — |
-| [2026-11-23 14:00](checks/2026-11.md#es-boe-autonomico-20261123t140025z) | boe-autonomico | 24 | 0 | 0 | 0 | 0 (0) | sin cambios `audit-disagrees` | — |
-| [2026-11-23 01:08](checks/2026-11.md#es-boe-autonomico-20261123t010821z) | boe-autonomico | 10 | 0 | 0 | 0 | 0 (0) | sin cambios | — |
 
 ## Compruébelo usted mismo
 
