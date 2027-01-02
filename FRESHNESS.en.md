@@ -8,7 +8,7 @@ How global-law measures how current every country is: [global-law FRESHNESS.md](
 
 ### BOE consolidated legislation, autonomous communities (open data) · `spain/galicia/acts`
 
-- The official source last read and every act held here checked against it: **2027-01-01 06:08 UTC**.
+- The official source last read and every act held here checked against it: **2027-01-02 08:58 UTC**.
 - Acts held here: 217; current at the source: 211; changed at the source since the version held here: 6; no longer at the source: 0.
 - Compared with the source in this read: 1 of the 217 acts held here; the others were not compared in this read (see the check's note).
 - Not published: 6 (changed at the source since the version held here: 6); with no reason: 0.
